@@ -70,3 +70,21 @@ Description: QuakeC IDE with its own compiler, live in-game preview and a built-
  QuakeC Studio is an IDE for QuakeC with its own compiler, a live in-game preview built on
  its own QuakeC VM, a built-in agent and a map editor. Quake's game data is not included.
 
+Package: quakec-studio
+Version: 2026.11.5
+Architecture: amd64
+Maintainer: QuakeC Studio contributors <https://github.com/quakecstudio/editor/issues>
+Depends: libc6 (>= 2.35), libasound2t64 | libasound2, libxkbcommon0, libxkbcommon-x11-0, libx11-6, libx11-xcb1, libxcursor1, libxrandr2, libxi6, libvulkan1 | libgl1
+Recommends: libwayland-client0, libwayland-cursor0, libwayland-egl1, mesa-vulkan-drivers, gnome-keyring
+Filename: pool/main/quakec-studio_2026.11.5_amd64.deb
+Size: 36846434
+MD5sum: 035db9d6acf5b98780af7192262ec9a4
+SHA1: 5b64f49ab560f57c2fa52f84b185d1064c57fa07
+SHA256: a569bcc1164ce545a2ac8f7bfa521ce5d56bf50f760a9af4f9c17b52a95cde36
+Section: devel
+Priority: optional
+Homepage: https://github.com/quakecstudio/editor
+Description: QuakeC IDE with its own compiler, live in-game preview and a built-in agent
+ QuakeC Studio is an IDE for QuakeC with its own compiler, a live in-game preview built on
+ its own QuakeC VM, a built-in agent and a map editor. Quake's game data is not included.
+

@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Fri, 27 Nov 2026 16:37:55 +0000
+Date: Sun, 29 Nov 2026 05:21:53 +0000
 Description: QuakeC Studio packages
 Label: QuakeC Studio
 Origin: QuakeC Studio
 Suite: stable
 MD5Sum:
- a3f89058fea42a06ec64e21211578d84             4008 main/binary-amd64/Packages
- b50f446f7913335b20067365b506dfd5              935 main/binary-amd64/Packages.gz
- 22acd114bdbf7117f01016349f17f078             4008 main/binary-arm64/Packages
- 339b964f5ddf2a15b5882702ffd91459              935 main/binary-arm64/Packages.gz
+ d8f524132629abf659b51171f7d5a9c9             5010 main/binary-amd64/Packages
+ 6dba0faf1e574481f97bfc250ee7945f             1046 main/binary-amd64/Packages.gz
+ 2e406457810a6b6103b4118b215dc257             5010 main/binary-arm64/Packages
+ 39191517ba86fded6664132ef28a1008             1048 main/binary-arm64/Packages.gz
 SHA1:
- a4e854948aacb8fd239de512f337280023deaa5c             4008 main/binary-amd64/Packages
- d6fc4bdd30dc91d6a75d9823075d90a39879ae1d              935 main/binary-amd64/Packages.gz
- 5d811a64f7a48aa0cf9e55038c15180943b1af60             4008 main/binary-arm64/Packages
- ee6d125a4cd7ff979b606b7baaf22ce5fd9a532b              935 main/binary-arm64/Packages.gz
+ db258a1d8d7997139a71e5b7ac2d1de549682e88             5010 main/binary-amd64/Packages
+ fb65f09c7c7326a5d146dcee46a0c82bcd7bf764             1046 main/binary-amd64/Packages.gz
+ 97735dc1cd13cd2ae8ab11b93ecc2f6ea9ca8c8a             5010 main/binary-arm64/Packages
+ ea9372f2a2da660e38d02d27ffa744392cdd28ef             1048 main/binary-arm64/Packages.gz
 SHA256:
- 46661c2cb4448a4d61df67ba9240893cec4869579d580011b7cbc68dd35d5447             4008 main/binary-amd64/Packages
- 56b7afe4ce911abdbdbdc4b9c9cbc71dbcad977a66829e8d7168cd801dcf7055              935 main/binary-amd64/Packages.gz
- 6887ff3f0c481f15530a616e1904ddffb495942f1404bc2b85dea4d15a208871             4008 main/binary-arm64/Packages
- 48e5456aa98bff8873631e5ca9e2c295e45195f7251a0d368db0e1f22470fbfe              935 main/binary-arm64/Packages.gz
+ f8b3b83d67551f35289b3c3fa641770581f8f000c890772c26ff532237c1806a             5010 main/binary-amd64/Packages
+ 0a17eb8afe837862d16e10a7481b48d74cf1c5b886bce228aa3ea9e7eb33d642             1046 main/binary-amd64/Packages.gz
+ 6f7b2b8369e36414755892aa3a3e3d8dbba4ac7d73484dd0c15ef611c2541aae             5010 main/binary-arm64/Packages
+ a09c2d15ebd482981a3042ba397b66fbc875dbe00871d6aa1046d45e4cda33c1             1048 main/binary-arm64/Packages.gz
 SHA512:
- 65e122e8d447ea48b18c75bbb83b2cf203d0232f5f5f97cf5168b3c03b214ac73ace037375832828270434a21f82c3e980f89a568491912ee71b6baf1d7087b4             4008 main/binary-amd64/Packages
- b8a6a90896b951b2c6a08b7f0e35e7026eafbe4d8f01e7d410305d544da3ea5d866a8e4107489329f5a7c99ddddccde4d8a91dee4eafbf6a7687e9c6062ba7e1              935 main/binary-amd64/Packages.gz
- 7eded2d647cbbbf1ab84ada37905401cedfb4824b1ce71a992d2aa2575e9f20eff4c6bd5df42670fc3d649d871168a2bdfa54a555f71e5ee040a3e1a3745a21f             4008 main/binary-arm64/Packages
- e3f096d075b454c0f265c967354a8b85fb72ff2cbb57187e9867748a37a05ede4509f15e49af8e058203545ab7f057efee07799d3db6a10272b787eff89d3655              935 main/binary-arm64/Packages.gz
+ 32cb40072d2569fbabbd563b1f68cf9ce39284898b163326b10633c759f7ff988e0f4b08cf6fd883385aa9a6bd0d63bf24388a9ca9cb39b9df73a7e3948a3414             5010 main/binary-amd64/Packages
+ 9fcb78ee38a729e096a017dddfd8a413746b214c1f7cb1330d2c132511825886737f87a63151504afea29b60e8d9735437b775c39cf0b515f634d62ce9e0ee82             1046 main/binary-amd64/Packages.gz
+ e279a7935eb1c63bd80a6a412d965ae64193cc4a264db592e9310c8c1046e014a9d25797cc4b4b79db86b118c165481b5959ab9d8566cceb60c5a8c3ae89c269             5010 main/binary-arm64/Packages
+ a536d5f2e0eede4acd6d96989fa8c5928917668fed6727928adc1cb1d709a32bb168ba8cd2592979cb79210259f615389604b398dbf04819a3c5574dbde39d3c             1048 main/binary-arm64/Packages.gz
